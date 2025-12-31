@@ -1,0 +1,45 @@
+
+.sidebar {
+    height: 100vh;
+    background-color: #000000; 
+    padding-top: 1rem;
+}
+
+.sidebar .nav-link {
+    color: #f8f9fa; 
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+}
+
+.sidebar .nav-link:hover {
+     background-color: #495057;
+     color: #d75555 !important;
+
+}
+
+.main-content {
+    padding: 20px;
+        
+}
+
+#vehicleCarousel .carousel-control-next {
+    
+    background-color: #dc3545; 
+    opacity: 1; 
+    width: 30px; 
+    height: 30px;
+    border-radius: 20%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+#vehicleCarousel .carousel-control-prev {
+    background-color: #dc3545; 
+    opacity: 1;
+    width: 30px; 
+    height: 30px;
+    border-radius: 20%;
+    top: 50%;
+    transform: translateY(-50%);
+}

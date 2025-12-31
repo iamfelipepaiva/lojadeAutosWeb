@@ -1,0 +1,125 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9ecef;
+    overflow-x: hidden;
+}
+
+.logo {
+    border-radius: 20%;
+}
+.navbar {
+    margin-bottom: 20px;
+    background: linear-gradient(to right, red, black);
+}
+
+.tituloLoja {
+    color: white; 
+    font-family: 'Georgia', serif; 
+    font-size: 1.5rem; 
+    text-shadow: 2px 2px 8px rgba(0, 123, 255, 0.5);
+}
+
+.nav-item {
+    color: white; 
+    font-weight: bold; 
+    letter-spacing: 1px; 
+    transition: all 0.3s ease;
+}
+
+.nav-link {
+    text-shadow: 2px 2px 8px rgba(252, 7, 7, 0.5);
+}
+
+.home-section {
+    background-image: url(bg-img.jpeg);
+    background-size: cover;
+    background-position: center;
+    color: black;
+    padding: 100px 0;
+    text-align: center;
+    width: 100vw; 
+    margin-left: calc(50% - 50vw);
+}
+
+.home-title{
+    color: #ff0000; 
+    text-shadow: 2px 2px 8px rgba(255, 0, 149, 0); 
+    font-family: 'Georgia', serif;
+}
+
+.about-us {
+    color: black; 
+    text-shadow: 2px 2px 8px rgba(248, 4, 4, 0.979); 
+    font-family: 'Georgia', serif;
+}
+
+.card {
+    transform: rotateY(0deg); 
+    perspective: 1000px;
+}
+
+.card-title {
+    color: black; 
+    text-shadow: 2px 2px 8px rgb(243, 0, 0); 
+    font-family: 'Georgia', serif;
+}
+
+.disponiveis-titulo {
+    color: black; text-shadow: 2px 2px 8px rgb(255, 0, 0); 
+    font-family: 'Georgia', serif;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.contact-us {
+    color: black; text-shadow: 2px 2px 8px rgb(255, 0, 0); 
+    font-family: 'Georgia', serif;
+}
+.footer {
+    background-color: #343a40;
+    color: white;
+    padding-top: 2rem;
+}
+        
+.footer h5 {
+    font-weight: bold;
+    color: #ff0000;
+    text-transform: uppercase;
+}
+        
+.footer a {
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+        
+.footer a:hover {
+    color: #007bff;
+    text-decoration: underline;
+}
+        
+.footer .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+        
+.footer .btn-primary:hover {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+        
+.footer ul li {
+    font-size: 0.9rem;
+    color: #cccccc;
+}
+        
+.footer p {
+    font-size: 0.9rem;
+    color: #cccccc;
+}
+        
+    

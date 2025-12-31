@@ -1,0 +1,30 @@
+
+.form-control:focus {
+    border-color: #000000 !important; 
+    box-shadow: 0 0 0 0.25rem rgba(0, 0, 0, 0.25) !important;
+    outline: 0 !important; 
+}
+
+.form-check-input:checked {
+    background-color: #000000; 
+    border-color: #000000;
+}
+
+.form-check-input:focus {
+    border-color: #000000 !important; 
+    box-shadow: 0 0 0 0.25rem rgba(0, 0, 0, 0.25) !important;
+}
+
+#automatico:checked {
+    background-color: #000000;
+    border-color: #000000;
+}
+
+.savebtn {
+    box-shadow: 0 0 15px #229203;
+}
+
+.cancelbtn {
+     box-shadow: 0 0 15px #e41a1a;
+}
+

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/auth.css">
+   <link href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wAAAN8AAAAAAAAAAAAAAAAkHOz/JBzs/yQc7P8kHOz/JBzs/yQc7P8kHOz/JBzs/yQc7P8kHOz/JBzs/yQc7P8kHOz/AAAAAAAAAAAAAAAAJBzs/xsVsf8bFbH/JBzs////////////////////////////JBzs/xsVsf8bFbH/JBzs/wAAAAAAAAAAAAAAACQc7P8A8f//v727/7+9u/8AAAD/AAAA/wAAAP8AAAD/AAAA/7+9u/+/vbv/APH//yQc7P8AAAAAAAAAAAAAAAAkHOz/JBzs/yQc7P8kHOz/JBzs/yQc7P8kHOz/JBzs/yQc7P8kHOz/JBzs/yQc7P8kHOz/AAAAAAAAAAAAAAAAAAAAACQc7P8kHOz/JBzs/yQc7P8kHOz/JBzs/yQc7P8kHOz/JBzs/yQc7P8kHOz/AAAAAAAAAAAAAAAAAAAAACQc7P8kHOz/AAAAAAAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/2lpaf8AAAAAJBzs/yQc7P8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wAAAAAAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAkHOz/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACQc7P8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGpqcv9qanL/ampy/wAAAABqanL/ampy/2pqcv8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADGxsn/AAAA/2pqcv8AAAAAampy/wAAAP+vr7T/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAampy/2pqcv9qanL/bmpfQGpqcv9qanL/ampy/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGpqcucAAAD/ampy/2pqcrdqanL/AAAA/2pqcv8AAAAAOTUmfwAAAN8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAampy/2pqcv9qanL/ampy/2pqcv8AAAAAAAAAAAAAAAA5NSZfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3/8AAN/zAACAAwAAgAMAAIADAACAAwAAwAcAAJATAAD7vwAA7+8AAPEfAADxHwAA8R8AAPAbAAD4PwAA//8AAA==" rel="icon" type="image/x-icon">
+    <title>Login</title>
+</head>
+<body>
+    <section class="container">
+        <div class="card-auth">
+            
+            <div class="auth-content">
+                <h1>Login</h1>
+            
+                <form id="login-form">
+                    <div class="input-form">
+                        <i class="fa-solid fa-envelope"></i> 
+                        <input type="email" name="email" placeholder="Insira seu e-mail" id="email">
+                    </div>
+    
+                    <div class="input-form">
+                         <i class="fa-solid fa-lock"></i>
+                        <input type="password" name="senha" placeholder="Insira sua senha" id="senha">
+                    </div>
+    
+                    <div class="group-links">
+                        <div class="checkbox-remember">
+                            <input type="checkbox" name="remember" id="remember">
+                            <label for="remember">Mantenha-me conectado</label>
+                        </div>
+    
+                        <div class="link-forgot-password">
+                            <a href="#">Esqueci minha senha!</a>
+                        </div>
+                    </div>
+    
+                    <button type="submit" class="btn-auth">Entrar</button>
+    
+                    <div class="link-signup">
+                        <a href="./signup.html">Ainda não tem uma conta? <span>Cadastre-se</span></a>
+                    </div>
+                </form>
+            </div>
+
+                 <div class="auth-promo">
+                <h2>Bem vindo de volta!</h2>
+                <p>Faça o login para acessar sua conta!</p>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="../js/auth/login.js"></script>
+</body>
+</html>

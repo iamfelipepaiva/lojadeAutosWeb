@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/auth.css">
+
+    <title>Cadastre-se</title> </head>
+<body>
+    <section class="container">
+        <div class="card-auth">
+            
+            <div class="auth-content">
+                <h1>Cadastre-se</h1> <form id="signup-form"> 
+    
+                    <div class="input-form">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" name="nome" placeholder="Insira seu nome" id="nome">
+                    </div>
+
+                    <div class="input-form">
+                        <i class="fa-solid fa-envelope"></i> <input type="email" name="email" placeholder="Insira seu e-mail" id="email">
+                    </div>
+    
+                    <div class="input-form">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" name="senha" placeholder="Insira sua senha" id="senha">
+                    </div>
+                   
+                    <button type="submit" class="btn-auth">Cadastrar</button>
+    
+                    <div class="link-signup">
+                        <a href="./login.html">Já possui uma conta? <span>Acesse-a</span></a>
+                    </div>
+                </form>
+            </div>
+
+                <div class="auth-promo">
+                <h2>Bem vindo!</h2>
+                <p>Insira seus dados para criar uma conta!</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="../js/auth/signup.js"></script>
+</body>
+</html>

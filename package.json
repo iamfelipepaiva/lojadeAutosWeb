@@ -1,0 +1,27 @@
+{
+  "name": "lojadeautossimwebpage",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamfelipepaiva/lojadeautossimwebpage.git"
+  },
+  "keywords": [],
+  "author": "Felipe",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/iamfelipepaiva/lojadeautossimwebpage/issues"
+  },
+  "homepage": "https://github.com/iamfelipepaiva/lojadeautossimwebpage#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}
